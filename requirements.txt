@@ -1,2 +1,2 @@
 requests==2.31.0
-yadisk==1.4.3
+yadisk~=3.4.1

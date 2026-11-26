@@ -8,9 +8,9 @@ from pathlib import Path
 class MinecraftArchiver:
 
     def __init__(self, custom_path=None):
-        self.saves_path = custom_path or self._get_default_saves_path()
+        self.saves_path = custom_path or self.get_default_saves_path()
 
-    def _get_default_saves_path(self):
+    def get_default_saves_path(self):
         home = Path.home()
         if os.name == "nt":
             return home / "AppData" / "Roaming" / ".minecraft" / "saves"
