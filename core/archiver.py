@@ -41,13 +41,14 @@ class MinecraftArchiver:
         if not world_path.exists():
             raise FileNotFoundError(f"World {world_name} not found")
 
-        if (world_path / "session.lock").exists():
-            raise PermissionError("World is currently locked by Minecraft")
+        # session.lock
+        # if (world_path / "session.lock").exists():
+        #     raise PermissionError("World is currently locked by Minecraft")
 
         with zipfile.ZipFile(output_zip_path, "w", zipfile.ZIP_DEFLATED) as zipf:
             for file_path in world_path.rglob("*"):
-                if file_path.name == "session.lock":
-                    continue
+                # if file_path.name == "session.lock":
+                #     continue
                 arcname = file_path.relative_to(world_path.parent)
                 zipf.write(file_path, arcname)
 
