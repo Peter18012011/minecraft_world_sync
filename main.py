@@ -52,7 +52,7 @@ def get_world_name(cloud):
 
 
 def main():
-    TOKEN = ""
+    TOKEN = input("Введите токен Яндекс Диска: ")
     cloud = CloudManager(TOKEN)
 
     if not cloud.check_connection():
