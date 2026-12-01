@@ -52,7 +52,7 @@ def get_world_name(cloud):
 
 
 def main():
-    TOKEN = "y0__wgBEN-njv8DGLaYTiCVjPH9GTDY1ZeXCNW9RuMt5cfC1jTy83eINR24DLnP"
+    TOKEN = ""
     cloud = CloudManager(TOKEN)
 
     if not cloud.check_connection():
