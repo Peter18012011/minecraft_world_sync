@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "worldsync",
+  "version": "${version}",
+  "name": "World Sync",
+  "description": "Фоновая синхронизация выбранных миров Minecraft с Яндекс.Диском.",
+  "authors": [
+    "WorldSync Team"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.worldsync.WorldSyncMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
